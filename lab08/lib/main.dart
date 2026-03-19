@@ -34,7 +34,8 @@ class _CameraScreeenState extends State<CameraScreeen> {
 
   Future<void> _takePhoto() async{
     final XFile? photo = await _picker.pickImage(
-      source: ImageSource.camera);
+      source: ImageSource.camera
+      );
 
     if (photo != null){
       final File imageFile = File(photo.path);
